@@ -15,13 +15,13 @@ public class CalculatorImpl extends UnicastRemoteObject implements Calculator {
     // Implementación de los métodos definidos en la interfaz
     @Override
     public int add(int a, int b) throws RemoteException {
-        System.out.println("Servidor: Recibida solicitud para sumar " + a + " y " + b);
+        System.out.println("Servidor: Recibida solicitud de cliente para sumar " + a + " y " + b);
         return a + b;
     }
 
     @Override
     public int subtract(int a, int b) throws RemoteException {
-        System.out.println("Servidor: Recibida solicitud para restar " + a + " y " + b);
+        System.out.println("Servidor: Recibida solicitud para de cliente restar " + a + " y " + b);
         return a - b;
     }
 }
